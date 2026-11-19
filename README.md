@@ -17,4 +17,4 @@ This page is automatically updated with the latest job listings for the newslett
 * [**Plattform Architekt AI (m/w/d)**](https://ictjobs.ch/system-netzwerktechnik-security-voip/plattform-architekt-ai-m-w-d/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
 
 ---
-*Last updated: 19-11-2026 22:31:27 Swiss Time*
+*Last updated: 19-11-2026 22:54:08 Swiss Time*
