@@ -5,16 +5,14 @@ This page is automatically updated with the latest job listings for the newslett
 **Schedule:** Runs every Thursday and Friday at 15:15, 15:30, 15:45, and 16:00 Swiss Time.
 *(Automatically adjusts for Daylight Saving Time / Summer Time)*
 
-### 🗓️ Extraction Date: 20-11-2026
-### 🚀 Targeted Newsletter Week: 23-11-2026
-
-> ⚠️ **Note:** No jobs for 23-11-2026 available yet.
+### 🗓️ Extraction Date: 26-11-2026
+### 🚀 Targeted Newsletter Week: 30-11-2026
 
 #### Newsletter Entries:
 
-* [**Application Manager:in (a) 100%**](https://ictjobs.ch/support-it-services/application-managerin-a-100/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
-* [**Software Engineer mit DevOps-Mindset 70–100%**](https://ictjobs.ch/software-entwicklung/software-engineer-mit-devops-mindset-70-100/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
-* [**Plattform Architekt AI (m/w/d)**](https://ictjobs.ch/system-netzwerktechnik-security-voip/plattform-architekt-ai-m-w-d/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
+* [**Service Manager | 80%–100%**](https://ictjobs.ch/support-it-services/service-manager-80-100/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
+* [**Support Engineer (m/w/x) 80–100%**](https://ictjobs.ch/support-it-services/support-engineer-m-w-x-80-100/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
+* [**Microsoft Copilot Adoption & Change Lead (Bern/Zürich) 80–100%**](https://ictjobs.ch/ai-machine-learning-robotik-automatisierung/microsoft-copilot-adoption-change-lead-bern-zuerich-80-100/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
 
 ---
-*Last updated: 20-11-2026 22:03:36 Swiss Time*
+*Last updated: 26-11-2026 23:19:58 Swiss Time*
