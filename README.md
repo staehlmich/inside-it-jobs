@@ -15,4 +15,4 @@ This page is automatically updated with the latest job listings for the newslett
 * [**Microsoft Copilot Adoption & Change Lead (Bern/Zürich) 80–100%**](https://ictjobs.ch/ai-machine-learning-robotik-automatisierung/microsoft-copilot-adoption-change-lead-bern-zuerich-80-100/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
 
 ---
-*Last updated: 27-11-2026 22:57:21 Swiss Time*
+*Last updated: 27-11-2026 23:24:23 Swiss Time*
