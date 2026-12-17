@@ -17,4 +17,4 @@ This page is automatically updated with the latest job listings for the newslett
 * [**Digital Adoption Manager (w/m/d) 80–100%**](https://ictjobs.ch/beratung-consultants/digital-adoption-manager-w-m-d-80-100/?encode_url=1&utm_source=nside-it.ch_jobliste_nl&utm_medium=inside_jobliste_nl&utm_campaign=jobliste_nl_inside-it.ch)
 
 ---
-*Last updated: 17-12-2026 19:25:28 Swiss Time*
+*Last updated: 17-12-2026 19:44:22 Swiss Time*
